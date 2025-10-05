@@ -1,0 +1,172 @@
+{
+  "categories": [
+    {"title": "Cappuccino", "icon": "assets/icons/Cappuccino.svg"},
+    {"title": "Cold Brew", "icon": "assets/icons/Cold_Brew.svg"},
+    {"title": "Espresso", "icon": "assets/icons/Esspreso.svg"},
+    {"title": "Sweet Corner", "icon": "assets/icons/Sweet.svg"}
+  ],
+  "drinks": [
+    {
+      "category": "Sweet Corner",
+      "name": "Chocolate Croissant",
+      "price": 60,
+      "image": "assets/images/Chocolate Croissant.jpeg"
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Butter Cookies",
+      "price": 30,
+      "image": "assets/images/Butter_Cookies.jpeg"
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Cookies",
+      "price": 40,
+      "image": "assets/images/Cookies.jpeg"
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Strawberry Cheesecake",
+      "price": 80,
+      "image": "assets/images/Strawberry_Cheesecake.jpeg"
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Lemon Cheesecake",
+      "price": 80,
+      "image": "assets/images/Lemon_Cheesecake.jpeg"
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Blueberry Cheesecake",
+      "price": 90,
+      "image": "assets/images/Blueberry_Cheesecake.jpeg"
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Lotus",
+      "price": 80,
+      "image": "assets/images/Lotus.jpeg"
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Brownies",
+      "price": 30,
+      "image": "assets/images/Brownies.jpeg"
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Lemon Cake",
+      "price": 50,
+      "image": "assets/images/Lemon_Cake.jpeg"
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Orang Cake",
+      "price": 35,
+      "image": "assets/images/Orang_Cake.jpeg"
+    },
+    {
+      "category": "Cappuccino",
+      "name": "Classic Cappuccino",
+      "price": 75,
+      "image": "assets/images/Classic_Cappuccino.jpeg"
+    },
+    {
+      "category": "Cappuccino",
+      "name": "Iced Cappuccino",
+      "price": 85,
+      "image": "assets/images/Iced_Cappuccino.jpeg"
+    },
+    {
+      "category": "Cappuccino",
+      "name": "French Cappuccino",
+      "price": 95,
+      "image": "assets/images/Frensh_Cappuccino.jpeg"
+    },
+    {
+      "category": "Cappuccino",
+      "name": "Caffè Latte",
+      "price": 90,
+      "image": "assets/images/Caff`e_Latte.jpeg"
+    },
+    {
+      "category": "Cappuccino",
+      "name": "Decaf Cappuccino",
+      "price": 80,
+      "image": "assets/images/Decaf_Cappuccino.jpeg"
+    },
+    {
+      "category": "Espresso",
+      "name": "Single Espresso",
+      "price": 45,
+      "image": "assets/images/Single_Espresso.jpeg"
+    },
+    {
+      "category": "Espresso",
+      "name": "Double Espresso",
+      "price": 60,
+      "image": "assets/images/Double_Espresso.jpeg"
+    },
+    {
+      "category": "Espresso",
+      "name": "Ristretto",
+      "price": 55,
+      "image": "assets/images/Ristretto.jpeg"
+    },
+    {
+      "category": "Espresso",
+      "name": "Lungo",
+      "price": 55,
+      "image": "assets/images/Lungo.jpeg"
+    },
+    {
+      "category": "Espresso",
+      "name": "Espresso Macchiato",
+      "price": 65,
+      "image": "assets/images/Espresso_Macchiato.jpeg"
+    },
+    {
+      "category": "Espresso",
+      "name": "Espresso Con Panna",
+      "price": 70,
+      "image": "assets/images/Espresso_Con_Panna.jpeg"
+    },
+    {
+      "category": "Cold Brew",
+      "name": "Classic Cold Brew",
+      "price": 90,
+      "image": "assets/images/Classic_Cold_Brew.jpeg"
+    },
+    {
+      "category": "Cold Brew",
+      "name": "Vanilla Cold Brew",
+      "price": 110,
+      "image": "assets/images/Vanilla_Cold_Brew.jpeg"
+    },
+    {
+      "category": "Cold Brew",
+      "name": "Nitro Cold Brew",
+      "price": 120,
+      "image": "assets/images/Nitro_Cold_Brew.jpeg"
+    },
+    {
+      "category": "Cold Brew",
+      "name": "Cold Brew Tonic",
+      "price": 100,
+      "image": "assets/images/Cold_Brew_Tonic.jpeg"
+    },
+    {
+      "category": "Cold Brew",
+      "name": "Mocha Cold Brew",
+      "price": 115,
+      "image": "assets/images/Moca_cold_brew.jpeg"
+    },
+    {
+      "category": "Cold Brew",
+      "name": "Coconut & Almond Cold Brew",
+      "price": 130,
+      "image": "assets/images/Coconut&Almond_Cold_Brew.jpeg"
+    }
+  ]
+}
